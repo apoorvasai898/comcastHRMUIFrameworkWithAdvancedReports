@@ -9,7 +9,6 @@
           <include name="login"/>
           <include name="logout"/>
           <include name="closeBrowser"/>
-          <include name="createProj2"/>
           <include name="launchBrowser"/>
           <include name="closeDbConnection"/>
           <include name="connectDatabse"/>

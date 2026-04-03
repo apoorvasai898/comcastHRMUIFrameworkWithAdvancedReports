@@ -73,9 +73,7 @@ public class LIstenerImplementation implements ITestListener, ISuiteListener {
 	public void onTestFailure(ITestResult result) {
 
 	    String methodName = result.getMethod().getMethodName();
-
-	    WebDriver driver = UtilityClassObject.getDriver();
-
+	    
 	    TakesScreenshot ts = (TakesScreenshot)UtilityClassObject.getDriver();
 	    String base64 = ts.getScreenshotAs(OutputType.BASE64);
 
